@@ -1,0 +1,91 @@
+{
+  "version": "1.0.0-demo",
+  "date": "2026-09-22",
+  "stats": {
+    "startTime": "2026-09-22T07:06:44.458Z",
+    "duration": 18433.173,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "name": "navegación completa, accesibilidad de inicio y diseño escritorio",
+      "ok": true,
+      "status": [
+        "expected"
+      ]
+    },
+    {
+      "name": "lectura persiste al recargar y admite navegación completa en ficha",
+      "ok": true,
+      "status": [
+        "expected"
+      ]
+    },
+    {
+      "name": "inspección crítica, orden, cierre, acta y liberación independiente",
+      "ok": true,
+      "status": [
+        "expected"
+      ]
+    },
+    {
+      "name": "CRUD cliente sede equipo, traslado y recepción",
+      "ok": true,
+      "status": [
+        "expected"
+      ]
+    },
+    {
+      "name": "CSV y XLSX importados, series como texto y rechazo de fórmulas",
+      "ok": true,
+      "status": [
+        "expected"
+      ]
+    },
+    {
+      "name": "respaldo restaura cambios, adjunto imagen y QR descargables",
+      "ok": true,
+      "status": [
+        "expected"
+      ]
+    },
+    {
+      "name": "perfil asesor no muestra costos, soporte solo diagnóstico y correo simulado",
+      "ok": true,
+      "status": [
+        "expected"
+      ]
+    },
+    {
+      "name": "PWA abre offline, cola conserva borrador y aplica al reconectar",
+      "ok": true,
+      "status": [
+        "expected"
+      ]
+    },
+    {
+      "name": "móvil sin desbordamiento, formulario y modal accesibles",
+      "ok": true,
+      "status": [
+        "expected"
+      ]
+    },
+    {
+      "name": "dos pestañas conservan borrador y rechazan edición con versión antigua",
+      "ok": true,
+      "status": [
+        "expected"
+      ]
+    },
+    {
+      "name": "mapa conserva sedes si el proveedor no responde y plantilla se asigna con base",
+      "ok": true,
+      "status": [
+        "expected"
+      ]
+    }
+  ]
+}

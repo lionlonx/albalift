@@ -1,0 +1,17 @@
+ALBALIFT · DEMO INTEGRADA
+
+1. Descomprime este ZIP.
+2. Para probarla gratis, entra a https://app.netlify.com/drop e inicia sesión.
+3. Arrastra SOLO la carpeta demo-para-subir.
+4. Abre el enlace HTTPS en computador o celular.
+
+GUIA_ALBALIFT.md explica todas las funciones y cómo mostrarla.
+CLAUDE.md contiene instrucciones para que Claude Code trabaje con el proyecto.
+Abre toda esta carpeta en Claude Code, no solo la compilación.
+
+Datos ficticios y cambios guardados en cada navegador.
+Perfiles y correo son simulaciones. No necesita claves para la demo.
+La aplicación real con usuarios y datos compartidos requiere la integración descrita en docs/PRODUCCION.md.
+
+No se publicó nada en Sites ni en otros proveedores.
+Programa realizado por AlbaVision · 3142832950.
